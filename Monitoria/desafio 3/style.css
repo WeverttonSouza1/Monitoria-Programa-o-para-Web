@@ -1,0 +1,11 @@
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 50px;
+}
+.item {
+    width: 100px;
+    height: 100px;
+    border-radius: 8px;
+}

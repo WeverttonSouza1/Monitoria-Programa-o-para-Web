@@ -1,0 +1,15 @@
+nav ul {
+    list-style: none;
+    display: flex;
+    background: #222;
+    padding: 0;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+    display: block;
+}
+nav a:hover {
+    background: #ff5722;
+}
